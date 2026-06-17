@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS tp5_spring_hibernate;
+
+USE tp5_spring_hibernate;
+
+CREATE TABLE IF NOT EXISTS students (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    firstName VARCHAR(100) NOT NULL,
+    lastName VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE
+);
